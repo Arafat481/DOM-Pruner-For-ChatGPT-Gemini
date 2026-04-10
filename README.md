@@ -1,11 +1,8 @@
-# ⚡ GPT DOM Pruner
+# ⚡ DOM Pruner
 
 > Fixes ChatGPT lag in long conversations. No hacks, no heavy scripts.
 
-![Extension Menu](menu.png)
 
-_Before vs after pasting large text blocks._
-![Performance Demo](demo.gif)
 
 ---
 
