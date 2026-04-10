@@ -92,6 +92,7 @@ Not because it’s “unbreakable” — it’s not — but to stop low-effort c
 Everything else is fully readable, including permissions and structure.
 
 ---
+Contact Me Via arafat90010@gmail.com
 
 License
 
