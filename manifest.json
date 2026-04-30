@@ -18,12 +18,12 @@
     "*://gemini.google.com/*"
   ],
   "icons": {
-    "128": "ARLine.png"
+    "128": "icons/ARLine.png"
   },
   "action": {
     "default_popup": "popup.html",
     "default_icon": {
-      "128": "ARLine.png"
+      "128": "icons/ARLine.png"
     }
   },
   "content_scripts": [
